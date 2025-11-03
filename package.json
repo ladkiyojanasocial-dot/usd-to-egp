@@ -1,0 +1,15 @@
+{
+  "name": "usd-egp-exchange-rate-tracker",
+  "version": "1.0.0",
+  "description": "Fluctuations in USD to EGP Exchange Rates 2025 – Egypt Currency Market Guide",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.x"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
